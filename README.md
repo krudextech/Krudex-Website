@@ -71,7 +71,7 @@ Krudex-Website/
 │       ├── notify.ts       # Optional Resend email on new inquiry
 │       └── structured-data.ts # JSON-LD payloads
 ├── e2e/                    # Playwright smoke tests
-├── .github/workflows/ci.yml # Lint, typecheck, build, e2e on every PR
+├── .github/                # CI, production check, security workflows; Dependabot
 ├── design/brand-archive/   # Old brand images (not deployed)
 ├── .env.example            # Sample environment variables template
 ├── next.config.ts          # Next.js configuration & routing rules
@@ -180,6 +180,17 @@ npm run build && npm run test:e2e   # Playwright smoke tests against the product
 The first Playwright run needs a browser: `npx playwright install chromium`, or reuse installed Chrome with `PW_CHANNEL=chrome npm run test:e2e`. The contact-form test mocks `/api/contact`, so it never writes to the database.
 
 CI (`.github/workflows/ci.yml`) runs all of the above on every push to `main` and every pull request.
+
+### Production workflows
+
+| File in `.github/` | Runs on | What it does |
+|---|---|---|
+| `workflows/ci.yml` | Pull requests, pushes to `main` | Lint, brand guard, typecheck, build, Playwright |
+| `workflows/production.yml` | Each successful Vercel production deployment, daily, manual | Read-only checks of the live site (`npm run smoke:production`) |
+| `workflows/security.yml` | Pull requests, pushes to `main`, weekly, manual | CodeQL, dependency review (PRs), `npm audit` (not on PRs) |
+| `dependabot.yml` | Weekly (npm), monthly (Actions) | Update pull requests |
+
+Vercel's Git integration deploys `main`, so no workflow deploys and no deploy secrets are stored in GitHub. Vercel does not wait for CI: to keep failing code off production, protect `main` so that pull requests and the `check` job are required. If a production check fails after a deployment, use **Instant Rollback** in the Vercel dashboard. The live URL defaults to `https://krudex.in`; override it with the `PRODUCTION_URL` repository variable.
 
 ---
 

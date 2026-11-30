@@ -1,0 +1,41 @@
+name: Production check
+
+# Vercel's Git integration does the deploying. This checks the live site after
+# each successful production deployment, once a day, and on demand.
+on:
+  deployment_status:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # Keyed by event state: Vercel's other statuses (pending, previews) are
+  # skipped below and must not displace a real check waiting in the queue.
+  group: production-check-${{ github.event.deployment_status.state || 'manual' }}-${{ github.event.deployment.environment || 'live' }}
+  cancel-in-progress: true
+
+jobs:
+  smoke:
+    if: >-
+      github.event_name != 'deployment_status' ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Always use the script from the default branch.
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - run: node scripts/smoke-production.mjs
+        env:
+          # Set the PRODUCTION_URL repository variable if the domain changes.
+          PRODUCTION_URL: ${{ vars.PRODUCTION_URL || 'https://krudex.in' }}
