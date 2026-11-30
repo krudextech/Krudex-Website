@@ -16,7 +16,7 @@ export const SITE_URL = resolveSiteUrl();
 export { BRAND } from '@/components/brand/brand';
 import { BRAND } from '@/components/brand/brand';
 export const SITE_NAME = BRAND.name;
-export const CONTACT_EMAIL = 'krudextechnologies@gmail.com';
+export const CONTACT_EMAIL = 'support@krudex.in';
 export const PHONES = ['+917207363444'] as const;
 /** How the phone number is shown on the page. */
 export const PHONE_DISPLAY = '+91 72073 63444';
