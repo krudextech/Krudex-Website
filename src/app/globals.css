@@ -15,6 +15,8 @@
   --color-krudex-accent: #2B7BB4; /* signature Krudex blue, 4.57:1 with #FFFFFF text */
   --color-krudex-accent-hover: #236899; /* 5.98:1 with #FFFFFF text */
   --color-krudex-accent-fg: #FFFFFF;
+  --color-whatsapp: #17843F; /* WhatsApp actions only; 4.7:1 with #FFFFFF text */
+  --color-whatsapp-hover: #126B33;
   --font-sans: var(--font-sans-primary);
   --font-display: var(--font-display-primary);
 }
@@ -159,4 +161,24 @@ select:focus-visible {
   -webkit-text-stroke: 1px rgba(250, 250, 250, 0.22);
   letter-spacing: -0.04em;
   font-family: var(--font-display);
+}
+
+/* Chat assistant icon: the eyes blink now and then (src/components/chat). */
+@keyframes kx-blink {
+  0%, 94%, 100% { transform: scaleY(1); }
+  97% { transform: scaleY(0.1); }
+}
+.kx-bot-eyes {
+  animation: kx-blink 5s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Chat typing dots. */
+@keyframes kx-typing {
+  0%, 60%, 100% { opacity: 0.3; transform: none; }
+  30% { opacity: 1; transform: translateY(-3px); }
+}
+.kx-typing {
+  animation: kx-typing 1.1s ease-in-out infinite;
 }

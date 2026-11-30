@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { Check, Wand2 } from 'lucide-react';
+import { suggestServices } from '@/lib/service-match';
 
 /**
  * Contact-form helper: the visitor describes an idea in plain words and we
@@ -9,21 +10,6 @@ import { Check, Wand2 } from 'lucide-react';
  * No API, no cost. "Use these" selects the services and adds the idea to
  * the details field.
  */
-
-const RULES: Array<{ service: string; words: string[] }> = [
-  { service: 'Web platform', words: ['website', 'web', 'saas', 'portal', 'dashboard', 'platform', 'crm', 'erp', 'booking', 'ecommerce', 'e commerce', 'store', 'shop', 'marketplace', 'admin', 'software', 'tool'] },
-  { service: 'Mobile app', words: ['app', 'apps', 'mobile', 'android', 'ios', 'iphone', 'phone', 'play store', 'app store'] },
-  { service: 'AI integration', words: ['ai', 'chatbot', 'chat bot', 'gpt', 'llm', 'machine learning', 'ml', 'automation', 'automate', 'recommendation', 'vision', 'predict', 'assistant'] },
-  { service: 'UI/UX design', words: ['design', 'ui', 'ux', 'logo', 'brand', 'branding', 'figma', 'prototype', 'redesign', 'look', 'identity', 'pitch deck'] },
-  { service: 'Google Ads', words: ['google ads', 'ads', 'adwords', 'ppc', 'paid', 'campaign', 'leads'] },
-  { service: 'Digital marketing', words: ['marketing', 'seo', 'social', 'instagram', 'facebook', 'linkedin', 'content', 'traffic', 'grow', 'growth', 'customers', 'sales', 'email marketing'] },
-  { service: 'Student training', words: ['student', 'students', 'learn', 'learning', 'course', 'training', 'internship', 'college', 'teach', 'career'] },
-];
-
-function suggest(idea: string): string[] {
-  const text = ` ${idea.toLowerCase().replace(/[^a-z0-9+ ]+/g, ' ')} `;
-  return RULES.filter((r) => r.words.some((w) => text.includes(` ${w} `) || text.includes(` ${w}s `))).map((r) => r.service);
-}
 
 export default function ServiceSuggester({
   onApply,
@@ -57,7 +43,7 @@ export default function ServiceSuggester({
       />
       <button
         type="button"
-        onClick={() => setResult(suggest(idea))}
+        onClick={() => setResult(suggestServices(idea))}
         disabled={idea.trim().length < 5}
         className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-full border border-krudex-accent/60 px-5 text-sm font-medium text-white transition-[background-color,border-color,color,opacity,transform] duration-200 hover:bg-krudex-accent hover:border-krudex-accent hover:text-krudex-accent-fg active:scale-[0.97] disabled:opacity-40"
       >

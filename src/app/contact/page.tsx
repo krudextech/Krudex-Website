@@ -11,18 +11,8 @@ import { CONTACT_EMAIL, PHONES, PHONE_DISPLAY, WHATSAPP_URL } from '@/lib/site';
 import { faqs } from '@/lib/faqs';
 import ServiceSuggester from '@/components/ServiceSuggester';
 import { getProgram } from '@/content/training';
+import { SERVICE_OPTIONS } from '@/lib/service-match';
 
-
-const serviceOptions = [
-  'Web platform',
-  'Mobile app',
-  'AI integration',
-  'UI/UX design',
-  'Google Ads',
-  'Digital marketing',
-  'Student training',
-  'Not sure yet',
-];
 
 const TRAINING_SERVICE = 'Student training';
 
@@ -64,6 +54,19 @@ function TrainingInterest({ onMatch }: { onMatch: (programTitle?: string) => voi
   return null;
 }
 
+// Preselects the services named in ?services= (links from the chat assistant).
+// Unknown values are ignored.
+function ServicesInterest({ onMatch }: { onMatch: (services: string[]) => void }) {
+  const raw = useSearchParams().get('services');
+
+  useEffect(() => {
+    const matched = (raw ?? '').split(',').filter((s) => SERVICE_OPTIONS.includes(s));
+    if (matched.length) onMatch(matched);
+  }, [raw, onMatch]);
+
+  return null;
+}
+
 export default function ContactPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
@@ -88,6 +91,11 @@ export default function ContactPage() {
     }
   }, []);
 
+  const selectServices = React.useCallback((matched: string[]) => {
+    setServicesError(false);
+    setServices(prev => [...new Set([...prev, ...matched])]);
+  }, []);
+
   const toggleFaq = (index: number) => {
     setOpenFaq(openFaq === index ? null : index);
   };
@@ -100,7 +108,7 @@ export default function ContactPage() {
   // Idea helper: preselect suggested services and add the idea to details.
   const applySuggestion = React.useCallback((suggested: string[], idea: string) => {
     setServicesError(false);
-    setServices(suggested.filter((sv) => serviceOptions.includes(sv)));
+    setServices(suggested.filter((sv) => SERVICE_OPTIONS.includes(sv)));
     setFormData((prev) => ({
       ...prev,
       details: prev.details.trim() ? prev.details : idea,
@@ -167,6 +175,7 @@ export default function ContactPage() {
     <main className="min-h-svh bg-transparent selection:bg-krudex-accent selection:text-krudex-accent-fg flex flex-col">
       <Suspense fallback={null}>
         <TrainingInterest onMatch={selectTraining} />
+        <ServicesInterest onMatch={selectServices} />
       </Suspense>
       <Navbar />
 
@@ -308,7 +317,7 @@ export default function ContactPage() {
                     <fieldset className="flex flex-col gap-3" aria-describedby={servicesError ? 'services-error' : undefined}>
                       <legend className={`${labelClass} mb-3`}>What do you need? *</legend>
                       <div className="flex flex-wrap gap-2.5">
-                        {serviceOptions.map((service) => (
+                        {SERVICE_OPTIONS.map((service) => (
                           <label key={service} className="relative">
                             <input
                               type="checkbox"
