@@ -230,7 +230,7 @@ export const ASSURANCES = [
 
 export const STATS = [
   { value: '4+', label: 'Client engagements' },
-  { value: '99', label: 'Peak Lighthouse score' },
+  { value: '95', label: 'Peak Lighthouse score' },
   { value: '24h', label: 'Response time' },
   { value: '100%', label: 'IP transferred to you' },
 ] as const;
