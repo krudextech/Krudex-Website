@@ -53,7 +53,7 @@ export default function ProgramExplorer() {
             Three programs. One way of teaching.
           </h2>
           <p className="text-krudex-muted text-base leading-relaxed">
-            Every program moves from fundamentals to a deployed capstone project, taught by industry experts in collaboration with NovaSkill Hub.
+            Every program moves from fundamentals to a deployed capstone project, taught by industry experts in collaboration with Knowvation Learnings.
           </p>
         </div>
 

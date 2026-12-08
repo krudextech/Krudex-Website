@@ -121,7 +121,7 @@ const ENTRIES: Entry[] = [
   })),
   {
     id: 'training',
-    keywords: 'student students training course courses learn class classes program programs novaskill hub college fresher teach',
+    keywords: 'student students training course courses learn class classes program programs knowvation learnings college fresher teach',
     body: TRAINING.summary,
     ask: ASK.training,
     reply: {

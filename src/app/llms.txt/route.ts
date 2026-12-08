@@ -36,7 +36,7 @@ function buildLlmsTxt(): string {
 
   return `# ${SITE_NAME}
 
-> ${SITE_NAME} is an engineering firm in Hyderabad, Telangana, India. It builds SaaS products, web platforms and mobile apps, integrates AI and machine learning, designs interfaces and brands, runs Google Ads and digital marketing, and trains students with industry experts in collaboration with NovaSkill Hub. It works with clients worldwide.
+> ${SITE_NAME} is an engineering firm in Hyderabad, Telangana, India. It builds SaaS products, web platforms and mobile apps, integrates AI and machine learning, designs interfaces and brands, runs Google Ads and digital marketing, and trains students with industry experts in collaboration with Knowvation Learnings. It works with clients worldwide.
 
 Key facts:
 

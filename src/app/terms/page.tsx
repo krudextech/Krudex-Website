@@ -60,7 +60,7 @@ export default function TermsPage() {
           heading: 'Third-party links',
           body: (
             <p>
-              The site may link to other websites, including our training partner NovaSkill Hub. We are not
+              The site may link to other websites, including our training partner Knowvation Learnings. We are not
               responsible for the content or practices of sites we do not control.
             </p>
           ),

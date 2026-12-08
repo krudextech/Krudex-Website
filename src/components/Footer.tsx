@@ -49,7 +49,7 @@ const Footer = () => {
               <BrandLogo decorative className="text-[20px] md:text-[22px]" />
             </Link>
             <p className="text-krudex-muted text-sm leading-relaxed max-w-xs">
-              SaaS products, Google Ads and digital marketing, and student training with industry experts, in collaboration with NovaSkill Hub.
+              SaaS products, Google Ads and digital marketing, and student training with industry experts, in collaboration with Knowvation Learnings.
             </p>
           </div>
 

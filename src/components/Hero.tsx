@@ -119,7 +119,7 @@ const Hero = () => {
           {...fadeInUp(0.9)}
           className="text-krudex-muted text-[14px] md:text-[15px] min-[1920px]:text-[17px] min-[2400px]:text-[19px] leading-relaxed max-w-md mb-8 md:mb-10"
         >
-          Krudex builds SaaS products, grows businesses with Google Ads and digital marketing, and trains students with industry experts in collaboration with NovaSkill Hub.
+          Krudex builds SaaS products, grows businesses with Google Ads and digital marketing, and trains students with industry experts in collaboration with Knowvation Learnings.
         </motion.p>
 
         {/* CTA Buttons */}

@@ -12,7 +12,7 @@ export const organizationJsonLd = {
   email: CONTACT_EMAIL,
   telephone: PHONES[0],
   description:
-    'Krudex Global builds websites, web apps, mobile apps and SaaS products, runs Google Ads and digital marketing, and trains students with industry experts in collaboration with NovaSkill Hub.',
+    'Krudex Global builds websites, web apps, mobile apps and SaaS products, runs Google Ads and digital marketing, and trains students with industry experts in collaboration with Knowvation Learnings.',
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Hyderabad',

@@ -1,6 +1,6 @@
 # Krudex Global — Official Website & Platform
 
-A high-performance, modern web application and corporate portfolio for **Krudex Global** — a specialized software engineering studio building high-impact web platforms, interactive 3D WebGL experiences, enterprise AI integrations, Google Ads and digital marketing, and student training with industry experts in collaboration with NovaSkill Hub.
+A high-performance, modern web application and corporate portfolio for **Krudex Global** — a specialized software engineering studio building high-impact web platforms, interactive 3D WebGL experiences, enterprise AI integrations, Google Ads and digital marketing, and student training with industry experts in collaboration with Knowvation Learnings.
 
 Built with **Next.js 16 (App Router)**, **React 19**, **Three.js / React Three Fiber**, **Tailwind CSS v4**, and backed by **MongoDB Atlas**.
 
@@ -217,7 +217,7 @@ Static files live in `public/brand/`: `krudex-global-logo-royal.png` (full logo,
 |---|---|
 | `/` | Landing page featuring 3D Hero, interactive globe, metrics, services overview, and engineering process. |
 | `/services` | Comprehensive breakdown of engineering capabilities (AI, Web, Cloud, Product Design, Digital Marketing). |
-| `/training` | Student training led by industry experts, in collaboration with NovaSkill Hub. |
+| `/training` | Student training led by industry experts, in collaboration with Knowvation Learnings. |
 | `/about` | Company overview, vision and mission, and operating principles. |
 | `/our-team` | Profiles and technical specializations of Krudex engineers and designers. |
 | `/contact` | Project scoping inquiry form connected to MongoDB Atlas database. |

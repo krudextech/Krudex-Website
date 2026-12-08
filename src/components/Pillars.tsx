@@ -26,7 +26,7 @@ const pillars = [
     label: "Learn",
     audience: "For students",
     title: "Student training",
-    desc: "Practical training from industry experts, offered in collaboration with NovaSkill Hub.",
+    desc: "Practical training from industry experts, offered in collaboration with Knowvation Learnings.",
     cta: "See student training",
     href: "/training",
   },

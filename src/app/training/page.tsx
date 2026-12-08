@@ -62,7 +62,7 @@ export default function TrainingPage() {
               <div className="inline-flex items-center gap-2 border border-krudex-border px-3 py-1.5 mb-10">
                 <div className="w-1.5 h-1.5 rounded-full bg-krudex-accent"></div>
                 <span className="text-xs uppercase tracking-[0.2em] text-krudex-accent font-semibold">
-                  Student training · with NovaSkill Hub
+                  Student training · with Knowvation Learnings
                 </span>
               </div>
               <h1 className="font-display text-5xl md:text-7xl font-bold leading-[1.1] tracking-tight">
@@ -78,7 +78,7 @@ export default function TrainingPage() {
               className="flex flex-col items-start"
             >
               <p className="text-krudex-muted text-lg leading-relaxed mb-8">
-                Krudex Global and NovaSkill Hub train students in AI & Machine Learning, Java Full Stack and Python Full Stack. Industry experts take you from fundamentals to a deployed project.
+                Krudex Global and Knowvation Learnings train students in AI & Machine Learning, Java Full Stack and Python Full Stack. Industry experts take you from fundamentals to a deployed project.
               </p>
 
               <ul className="flex flex-wrap gap-2.5 mb-10" aria-label="Programs">
@@ -160,7 +160,7 @@ export default function TrainingPage() {
               <span className="text-xs uppercase tracking-[0.2em] text-krudex-accent font-semibold">In collaboration</span>
             </div>
             <h2 className="font-display text-4xl md:text-5xl text-white font-bold leading-tight">
-              Krudex Global <span className="text-white/45">×</span> NovaSkill Hub
+              Krudex Global <span className="text-white/45">×</span> Knowvation Learnings
             </h2>
           </motion.div>
           <motion.p
@@ -170,7 +170,7 @@ export default function TrainingPage() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="lg:col-span-5 text-krudex-muted text-base leading-relaxed"
           >
-            Krudex builds SaaS products, AI features and web platforms every day. Together with NovaSkill Hub, we bring that working knowledge to students, so what you learn matches how software teams work today.
+            Krudex builds SaaS products, AI features and web platforms every day. Together with Knowvation Learnings, we bring that working knowledge to students, so what you learn matches how software teams work today.
           </motion.p>
         </div>
       </section>

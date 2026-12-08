@@ -171,7 +171,7 @@ export const TRAINING = {
   title: 'Student Training',
   tagline: 'Learn from people who do the work.',
   summary:
-    'AI & Machine Learning, Java Full Stack and Python Full Stack programs, led by industry experts in collaboration with NovaSkill Hub. Each one ends in a deployed capstone project.',
+    'AI & Machine Learning, Java Full Stack and Python Full Stack programs, led by industry experts in collaboration with Knowvation Learnings. Each one ends in a deployed capstone project.',
   topics: [
     { title: 'AI & Machine Learning', text: 'Python, machine learning, deep learning and generative AI.' },
     { title: 'Java Full Stack', text: 'Core Java, Spring Boot, databases and React.' },
@@ -180,14 +180,14 @@ export const TRAINING = {
   reasons: [
     { title: 'Taught by industry experts', text: 'You learn from people who work in the field, so the examples and advice come from practice.' },
     { title: 'Backed by working teams', text: 'Krudex builds SaaS products and runs digital marketing, so the training stays close to how the work is done.' },
-    { title: 'With NovaSkill Hub', text: 'Krudex and NovaSkill Hub work together to bring this training to students.' },
+    { title: 'With Knowvation Learnings', text: 'Krudex and Knowvation Learnings work together to bring this training to students.' },
   ],
   steps: [
     'Send an enquiry and tell us what you want to learn.',
     'We reply within one business day.',
     'We share the current format, dates and fees.',
   ],
-  tags: ['Industry experts', 'Hands-on', 'NovaSkill Hub'],
+  tags: ['Industry experts', 'Hands-on', 'Knowvation Learnings'],
 } as const;
 
 export const PROCESS = [

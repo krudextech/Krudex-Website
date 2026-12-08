@@ -99,7 +99,7 @@ const teamMembers = [
     initials: "SN",
     accent: "#2B7BB4",
     accentRgb: "43, 123, 180",
-    bio: "Leads student training at Krudex with NovaSkill Hub, shaping programs with industry experts so students learn how the work is done in practice.",
+    bio: "Leads student training at Krudex with Knowvation Learnings, shaping programs with industry experts so students learn how the work is done in practice.",
     skills: ["Training Programs", "Mentoring", "Curriculum Design", "Student Success", "Industry Partnerships"],
     socials: [
       { type: "linkedin" as const, url: "#" },

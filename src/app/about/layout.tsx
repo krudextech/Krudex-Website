@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "An engineering firm in Hyderabad building SaaS products, running Google Ads and digital marketing, and training students with industry experts in collaboration with NovaSkill Hub.",
+  description: "An engineering firm in Hyderabad building SaaS products, running Google Ads and digital marketing, and training students with industry experts in collaboration with Knowvation Learnings.",
   alternates: { canonical: "/about" },
 };
 

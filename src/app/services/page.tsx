@@ -121,7 +121,7 @@ export default function ServicesPage() {
             <div>
               <h2 className="text-white font-bold text-xl mb-2">Are you a student?</h2>
               <p className="text-krudex-muted text-sm leading-relaxed max-w-xl">
-                We also train students with industry experts, in collaboration with NovaSkill Hub.
+                We also train students with industry experts, in collaboration with Knowvation Learnings.
               </p>
             </div>
             <Link
