@@ -16,7 +16,7 @@ export default function PrivacyPage() {
     <LegalPage
       eyebrow="LEGAL"
       title="Privacy Policy"
-      updated="3 November 2026"
+      updated="20 December 2026"
       intro={
         <p>
           Krudex Global (&ldquo;Krudex&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) is based in Hyderabad,
@@ -51,8 +51,53 @@ export default function PrivacyPage() {
                 .
               </p>
               <p>
-                We do not use advertising cookies or sell your personal data. This website does not set cookies of its
-                own.
+                <strong>Analytics and advertising.</strong> Google services on this website may collect your IP
+                address, device and browser details, and the pages you view. See &ldquo;Cookies and advertising&rdquo; below.
+              </p>
+              <p>We do not sell your personal data for money.</p>
+            </>
+          ),
+        },
+        {
+          heading: 'Cookies and advertising',
+          body: (
+            <>
+              <p>
+                We use Google Tag Manager and Google Analytics to understand how the website is used, and Google
+                AdSense to show ads. These services may set or read cookies, or use similar technologies such as web
+                beacons and IP addresses, in your browser.
+              </p>
+              <ul>
+                <li>
+                  Third-party vendors, including Google, use cookies to serve ads based on your previous visits to
+                  this website or other websites.
+                </li>
+                <li>
+                  Google&apos;s use of advertising cookies enables it and its partners to serve ads to you based on
+                  your visits to this website and/or other websites on the internet.
+                </li>
+                <li>
+                  You can opt out of personalised advertising in{' '}
+                  <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">
+                    Google&apos;s Ads Settings
+                  </a>
+                  , or opt out of some other vendors&apos; use of cookies for personalised advertising at{' '}
+                  <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">
+                    aboutads.info
+                  </a>
+                  .
+                </li>
+              </ul>
+              <p>
+                You can also block or delete cookies in your browser settings. Learn more about{' '}
+                <a
+                  href="https://policies.google.com/technologies/partner-sites"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  how Google uses information from sites that use its services
+                </a>
+                .
               </p>
             </>
           ),
@@ -64,6 +109,7 @@ export default function PrivacyPage() {
               <li>To read and reply to your inquiry, and to follow up about the project or training you asked about.</li>
               <li>To prepare a proposal, statement of work, or training details if you ask for one.</li>
               <li>To protect the website and form from spam and abuse.</li>
+              <li>To understand how the website is used, and to show ads on it.</li>
             </ul>
           ),
         },
@@ -73,7 +119,8 @@ export default function PrivacyPage() {
             <p>
               We process inquiry data because you asked us to respond (your consent and steps taken at your request
               before entering into a contract), and we process limited technical data for our legitimate interest in
-              keeping the website secure.
+              keeping the website secure. Where the law requires consent for analytics or advertising cookies, we rely
+              on your consent.
             </p>
           ),
         },
@@ -81,13 +128,17 @@ export default function PrivacyPage() {
           heading: 'Who we share it with',
           body: (
             <>
-              <p>We share personal data only with service providers that help us run this website:</p>
+              <p>We share personal data only with providers that help us run, measure, and fund this website:</p>
               <ul>
                 <li>
                   <strong>MongoDB Atlas</strong> securely stores inquiry records in a cloud database.
                 </li>
                 <li>
                   <strong>Cloudflare</strong> provides spam verification (Turnstile).
+                </li>
+                <li>
+                  <strong>Google</strong> provides tag management, analytics, and advertising (Tag Manager, Analytics,
+                  and AdSense).
                 </li>
                 <li>
                   <strong>Our email provider</strong> delivers a copy of your inquiry to our team&apos;s inbox.

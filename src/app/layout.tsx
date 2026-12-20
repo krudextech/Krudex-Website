@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans, Outfit } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
 import JsonLd from "@/components/JsonLd";
+import { GoogleAdSense } from "@/components/GoogleAdSense";
 import { GoogleTagHead, GoogleTagNoscript } from "@/components/GoogleTagManager";
 import ChatDock from "@/components/chat/ChatDock";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
@@ -96,6 +97,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning className={`${plusJakartaSans.variable} ${outfit.variable} dark`}>
       <head>
         <GoogleTagHead />
+        <GoogleAdSense />
       </head>
       <body suppressHydrationWarning className="min-h-svh bg-krudex-black text-krudex-text antialiased overflow-x-hidden">
         <GoogleTagNoscript />
