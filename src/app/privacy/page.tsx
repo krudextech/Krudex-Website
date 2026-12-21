@@ -16,7 +16,7 @@ export default function PrivacyPage() {
     <LegalPage
       eyebrow="LEGAL"
       title="Privacy Policy"
-      updated="20 December 2026"
+      updated="21 December 2026"
       intro={
         <p>
           Krudex Global (&ldquo;Krudex&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) is based in Hyderabad,
@@ -86,6 +86,18 @@ export default function PrivacyPage() {
                     aboutads.info
                   </a>
                   .
+                </li>
+                <li>
+                  Other ad vendors and networks working with Google may also use cookies to serve ads here. Google
+                  publishes a{' '}
+                  <a
+                    href="https://support.google.com/adsense/answer/9012903"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    list of these ad technology providers
+                  </a>{' '}
+                  with links to their privacy policies, where you can learn about their opt-out choices.
                 </li>
               </ul>
               <p>

@@ -3,16 +3,30 @@
 // container (tagmanager.google.com), not in code.
 export const GTM_ID = "GTM-TB33RXTW";
 
-/** Place as the first children of <head> in the root layout. */
+// EEA, UK and Switzerland: Google tags start with consent denied (Consent Mode)
+// until a consent message grants it. The message itself is a Google-certified
+// CMP, turned on in AdSense > Privacy & messaging, not in code.
+const CONSENT_REGIONS = [
+  "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT",
+  "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH",
+];
+
+/**
+ * The inline script loads GTM itself, because React may move a separate async
+ * script tag ahead of it and the consent defaults have to be set first.
+ * Place as the first children of <head> in the root layout.
+ */
 export function GoogleTagHead() {
   return (
     <>
-      <script async src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
       <script
         dangerouslySetInnerHTML={{
           __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());`,
+gtag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:${JSON.stringify(CONSENT_REGIONS)}});
+gtag('js', new Date());
+dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'});
+(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=${GTM_ID}';document.head.appendChild(s);})();`,
         }}
       />
     </>
