@@ -15,7 +15,7 @@ export const BRAND = {
   logoSrc: '/brand/krudex-global-logo-royal.png',
   logoWidth: 493,
   logoHeight: 140,
-  /** Krudex mark, 512×512 transparent, for structured data. */
+  /** Krudex X mark on a dark tile, 512×512, for structured data (Google shows it on white). */
   markSmallSrc: '/brand/krudex-global-mark-royal-512.png',
   logoAlt: 'Krudex Global',
 } as const;

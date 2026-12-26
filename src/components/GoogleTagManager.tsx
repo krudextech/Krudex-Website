@@ -15,11 +15,17 @@ const CONSENT_REGIONS = [
  * The inline script loads GTM itself, because React may move a separate async
  * script tag ahead of it and the consent defaults have to be set first.
  * Place as the first children of <head> in the root layout.
+ *
+ * suppressHydrationWarning: AdSense inserts its own script (without the async
+ * attribute) before the first script in <head>. When it loads before React
+ * hydrates, React compares that script with this one and reports a mismatch.
+ * This script has already run from the server HTML by then, so it is harmless.
  */
 export function GoogleTagHead() {
   return (
     <>
       <script
+        suppressHydrationWarning
         dangerouslySetInnerHTML={{
           __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}

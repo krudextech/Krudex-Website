@@ -4,6 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
+import { OFFERINGS, TRAINING } from '@/content/offerings';
 
 const pillars = [
   {
@@ -11,6 +12,7 @@ const pillars = [
     audience: "For founders and businesses",
     title: "SaaS products",
     desc: "We design and engineer SaaS platforms, mobile apps, and AI features, from first version to production scale.",
+    products: OFFERINGS.filter((o) => o.id !== 'digital-marketing').map((o) => o.title),
     cta: "See product services",
     href: "/services",
   },
@@ -19,6 +21,7 @@ const pillars = [
     audience: "For businesses that need customers",
     title: "Google Ads & digital marketing",
     desc: "Google Ads, SEO, social, and content, run as one system and measured by the leads and revenue they bring.",
+    products: ["Google Ads & Meta campaigns", "SEO", "Social media & content", "Landing pages & email marketing"],
     cta: "See marketing services",
     href: "/services#digital-marketing",
   },
@@ -27,6 +30,7 @@ const pillars = [
     audience: "For students",
     title: "Student training",
     desc: "Practical training from industry experts, offered in collaboration with NovaSkill Hub.",
+    products: TRAINING.topics.map((t) => t.title),
     cta: "See student training",
     href: "/training",
   },
@@ -63,7 +67,18 @@ const Pillars = () => {
                 <div className="text-krudex-accent font-sans font-semibold text-xs uppercase tracking-[0.2em] mb-6">{pillar.label}</div>
                 <h3 className="text-white font-medium text-xl mb-2">{pillar.title}</h3>
                 <p className="text-white/60 text-sm mb-6">{pillar.audience}</p>
-                <p className="text-krudex-muted text-sm leading-relaxed mb-10">{pillar.desc}</p>
+                <p className="text-krudex-muted text-sm leading-relaxed mb-8">{pillar.desc}</p>
+                <div className="border-t border-krudex-border pt-6 mb-10">
+                  <p className="text-white/60 text-xs font-semibold uppercase tracking-[0.15em] mb-4">Our products</p>
+                  <ul className="flex flex-col gap-3">
+                    {pillar.products.map((product) => (
+                      <li key={product} className="flex items-start gap-3 text-sm text-white/80 leading-relaxed">
+                        <span aria-hidden="true" className="w-1.5 h-1.5 rounded-full bg-krudex-accent flex-shrink-0 mt-2" />
+                        {product}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
                 <span className="mt-auto inline-flex items-center gap-2 text-white text-sm font-medium">
                   {pillar.cta}
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
