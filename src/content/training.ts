@@ -1,6 +1,6 @@
 /**
  * Student training programs, run by Krudex Global in collaboration with
- * Knowvation Learnings. Single source for /training, the path finder, the contact
+ * NovaSkill Hub. Single source for /training, the path finder, the contact
  * form's program prefill and the Course structured data.
  *
  * Format, dates and fees are shared on enquiry, so they are not listed here.

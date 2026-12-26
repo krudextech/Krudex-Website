@@ -33,12 +33,12 @@ export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURICo
  * deploy without the content changing.
  */
 export const ROUTES = [
-  { path: '/', priority: 1, changeFrequency: 'weekly', lastModified: '2026-11-05' },
-  { path: '/services', priority: 0.9, changeFrequency: 'monthly', lastModified: '2026-11-05' },
-  { path: '/training', priority: 0.8, changeFrequency: 'weekly', lastModified: '2026-11-05' },
-  { path: '/contact', priority: 0.8, changeFrequency: 'monthly', lastModified: '2026-11-09' },
-  { path: '/about', priority: 0.7, changeFrequency: 'monthly', lastModified: '2026-11-04' },
+  { path: '/', priority: 1, changeFrequency: 'weekly', lastModified: '2026-12-26' },
+  { path: '/services', priority: 0.9, changeFrequency: 'monthly', lastModified: '2026-12-26' },
+  { path: '/training', priority: 0.8, changeFrequency: 'weekly', lastModified: '2026-12-26' },
+  { path: '/contact', priority: 0.8, changeFrequency: 'monthly', lastModified: '2026-12-26' },
+  { path: '/about', priority: 0.7, changeFrequency: 'monthly', lastModified: '2026-12-26' },
   // { path: '/our-team', priority: 0.6, changeFrequency: 'monthly', lastModified: '2026-11-05' }, // Temporarily hidden; uncomment to re-enable
   { path: '/privacy', priority: 0.2, changeFrequency: 'yearly', lastModified: '2026-12-21' },
-  { path: '/terms', priority: 0.2, changeFrequency: 'yearly', lastModified: '2026-11-03' },
+  { path: '/terms', priority: 0.2, changeFrequency: 'yearly', lastModified: '2026-12-26' },
 ] as const;
